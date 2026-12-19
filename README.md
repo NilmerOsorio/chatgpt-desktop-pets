@@ -16,7 +16,9 @@ ChatGPT Desktop’s built-in pet feature displays the character and chooses when
 
 ## 🗂️ Explore the project
 
-Start with the [architecture overview](docs/architecture.md) to see how the pieces of a pet package fit together. For now, [`pets/`](pets/) and [`templates/`](templates/) are placeholders for individual character packages and reusable layouts.
+Meet [Luma](pets/luma/), a lilac music sprite with an amber tuning fork. Her idle animation and pointer-following gaze were tested in ChatGPT Desktop on Windows.
+
+The [architecture overview](docs/architecture.md) describes the tested native package format. The [V2 package template](templates/native-v2/) shows the files to prepare for another pet.
 
 ## Author and licence
 
