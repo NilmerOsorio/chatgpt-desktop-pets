@@ -1,21 +1,23 @@
-# ChatGPT Desktop Pets
+# 🐾 ChatGPT Desktop Pets
 
-An in-development collection of animated companions for the built-in pet feature in ChatGPT Desktop. Each character is designed as a separate package with its own artwork, animations and preview. ChatGPT Desktop handles rendering and chooses when each animation plays.
+**If you could share your desktop with one fictional character, who would you choose?**
 
-## Project status
+ChatGPT Desktop Pets started with a thought that made me smile. I imagined **Zero Two** from *DARLING in the FRANXX* or **Hatsune Miku**, the virtual singer, as a tiny animated companion keeping me company. The more I thought about who could join the built-in pets in ChatGPT Desktop, the more fun the idea became.
 
-The repository currently contains the project foundation. Once the first pet has been tested in ChatGPT Desktop, its package will include a preview, installation steps and the app version used for testing.
+I want to build a collection inspired by the characters I love from anime, games and other fictional worlds, and give you the chance to find a companion you’d be just as happy to have around.
 
-## Repository layout
+[View the project on GitHub](https://github.com/NilmerOsorio/chatgpt-desktop-pets)
 
-| Path | Purpose |
-| --- | --- |
-| `pets/` | Reserved for individual character packages. |
-| `templates/` | Reserved for reusable templates based on the tested package format. |
-| `docs/` | Project documentation, including the [architecture overview](docs/architecture.md). |
+## 🎨 From favourite character to desktop companion
 
-## Author and license
+When I imagine turning a familiar character into a pet, I start with what I’d recognise at a glance. It might be their silhouette, a detail in their outfit or the way they move. Those are the details I want to carry through to the desktop.
 
-Created and maintained by **NilmerOsorio**. The project's original software and documentation are available under the [MIT License](LICENSE). Each pet package will list its artwork credits and license terms.
+ChatGPT Desktop’s built-in pet feature displays the character and chooses when to play its animations. The package design brings each pet’s artwork and animation frames together with a preview, so you can see how the character comes across in motion.
 
-[Project repository on GitHub](https://github.com/NilmerOsorio/chatgpt-desktop-pets)
+## 🗂️ Explore the project
+
+Start with the [architecture overview](docs/architecture.md) to see how the pieces of a pet package fit together. For now, [`pets/`](pets/) and [`templates/`](templates/) are placeholders for individual character packages and reusable layouts.
+
+## Author and licence
+
+Copyright © 2026 **NilmerOsorio**, the project’s creator and maintainer. The project’s original software and documentation are available under the [MIT licence](LICENSE). Artwork credits and separate licence terms belong with each pet package.
