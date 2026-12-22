@@ -18,6 +18,8 @@ ChatGPT Desktop’s built-in pet feature displays the character and chooses when
 
 Meet [Luma](pets/luma/), a lilac music sprite with an amber tuning fork. Her idle animation and pointer-following gaze were tested in ChatGPT Desktop on Windows.
 
+Meet [Wicklet](pets/wicklet/), a copper lantern who takes bouncy steps when dragged and flickers in place during a Work chat.
+
 The [architecture overview](docs/architecture.md) describes the tested native package format. The [V2 package template](templates/native-v2/) shows the files to prepare for another pet.
 
 ## Author and licence
